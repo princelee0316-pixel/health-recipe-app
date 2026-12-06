@@ -1,5 +1,5 @@
 /* Offline shell for the GitHub Pages project site at /health-recipe-app/. */
-const CACHE = 'health-recipe-shell-v2';
+const CACHE = 'health-recipe-shell-v3';
 const BASE = '/health-recipe-app';
 const INDEX = `${BASE}/index.html`;
 

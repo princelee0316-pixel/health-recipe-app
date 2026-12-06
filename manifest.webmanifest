@@ -8,8 +8,8 @@
   "start_url": "/health-recipe-app/",
   "scope": "/health-recipe-app/",
   "display": "standalone",
-  "background_color": "#f3efe4",
-  "theme_color": "#145c3a",
+  "background_color": "#f6f3ee",
+  "theme_color": "#f6f3ee",
   "categories": ["food", "health"],
   "icons": [
     {
