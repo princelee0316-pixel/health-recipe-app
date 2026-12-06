@@ -1,0 +1,1013 @@
+{
+ "version": 2,
+ "app": "헬스 레시피",
+ "style_notes": {
+  "channel_pattern": "요다맨 윤수민 쇼츠 형식",
+  "common_style": [
+   "훅: '다이어트 중에 ○○가 당길 때' + 한 통(1인분) 단백질·칼로리",
+   "고단백·저지방 치환(생크림→무지방 그릭요거트+파마산, 저지방 우유, 노슈가 콘 등)",
+   "닭가슴살 중심, 원팬·밀프렙(한 번에 6~12인분)",
+   "다지기로 고기를 찢어 소스를 배게 함",
+   "냉동 채소로 손질 최소화",
+   "정확한 그램·매크로는 영상 말보다 작성자 고정댓글에 있는 경우가 많음",
+   "말/자막에 없는 그램은 절대 지어내지 않고 '영상에 없음'으로 표시"
+  ]
+ },
+ "sources_used": [
+  "TubeAlfred youtube_video_get / youtube_url_resolve (제목·채널·길이·게시일, 설명은 비어 있음)",
+  "TubeAlfred youtube_video_transcript (한국어 자동자막)",
+  "작성자(@요다맨윤수민) 고정댓글 — 재료 그램·인분·1인분 매크로 (1번은 TubeAlfred 댓글, 2~5번은 유튜브 공개 댓글/Innertube)",
+  "앱 레시피 매크로는 nutrition_db.json(USDA FoodData Central 및 시판 소스 대표값) 재료 합산 추정. 공식 쇼츠는 합산하지 않음"
+ ],
+ "recipes": [
+  {
+   "id": "sriracha-honey-chicken-fried-rice",
+   "name": "스리라차 허니 치킨 볶음밥",
+   "source_url": "https://www.youtube.com/shorts/O_1KivOEbqc",
+   "video_id": "O_1KivOEbqc",
+   "channel": "요다맨 윤수민",
+   "channel_handle": "@요다맨윤수민",
+   "channel_url": "https://www.youtube.com/@요다맨윤수민",
+   "published": "2026-11-23",
+   "video_duration_s": 78,
+   "category": [
+    "볶음밥",
+    "밀프렙",
+    "원팬"
+   ],
+   "tags": [
+    "고단백",
+    "다이어트",
+    "닭가슴살",
+    "스리라차",
+    "매콤달달"
+   ],
+   "goal": "다이어트",
+   "meal": "점심",
+   "hook": "다이어트 중에 매콤하고 달달한 게 당길 때, 한 통에 단백질 42g · 479kcal",
+   "time": {
+    "minutes": null,
+    "source": "영상에 없음",
+    "estimate_minutes": 25,
+    "estimate_note": "원팬 밀프렙 기준 추정. 영상 길이(1:18)가 아님"
+   },
+   "servings": 6,
+   "servings_source": "작성자 고정댓글",
+   "ingredients": [
+    {
+     "name": "닭가슴살",
+     "amount": 780,
+     "unit": "g",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "note": "조리 전",
+     "nutrition_key": "chicken_breast_raw"
+    },
+    {
+     "name": "흰쌀밥",
+     "amount": 900,
+     "unit": "g",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "note": "밥 상태(지어 둔 밥)로 보는 것이 자연스러움. 영상은 '마지막 밥'만 언급",
+     "nutrition_key": "cooked_white_rice"
+    },
+    {
+     "name": "계란",
+     "amount": 6,
+     "unit": "개",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "note": "영상에서는 '레시피에 있는 계란도 뺐으니까 참고'라고 함. 영상 재현만 할 때는 생략 가능",
+     "nutrition_key": "egg_whole_raw"
+    },
+    {
+     "name": "양파",
+     "amount": 240,
+     "unit": "g",
+     "group": "채소",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "onion_raw"
+    },
+    {
+     "name": "대파",
+     "amount": 100,
+     "unit": "g",
+     "group": "채소",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "scallion_raw"
+    },
+    {
+     "name": "마늘",
+     "amount": 6,
+     "unit": "쪽",
+     "group": "채소",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "garlic_raw"
+    },
+    {
+     "name": "스리라차",
+     "amount": 60,
+     "unit": "g",
+     "group": "소스",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "sriracha"
+    },
+    {
+     "name": "꿀",
+     "amount": 30,
+     "unit": "g",
+     "group": "소스",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "honey"
+    },
+    {
+     "name": "저염간장",
+     "amount": 45,
+     "unit": "ml",
+     "group": "소스",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "soy_sauce"
+    },
+    {
+     "name": "참깨",
+     "amount": 2,
+     "unit": "작은술",
+     "group": "마무리",
+     "source": "작성자 고정댓글"
+    },
+    {
+     "name": "소금",
+     "amount": null,
+     "unit": "약간",
+     "group": "마무리",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "salt_pepper"
+    },
+    {
+     "name": "후추",
+     "amount": null,
+     "unit": "약간",
+     "group": "마무리",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "salt_pepper"
+    }
+   ],
+   "steps": [
+    "미리 스리라차·꿀·저염간장을 섞어 소스를 만들어 둔다. (영상: '만들어 놓은 스리라차 ○○ 소스'. 자동자막은 '마요'로 들었으나, 고정댓글 소스는 스리라차+꿀+간장이다.)",
+    "팬에 닭가슴살을 올려 한쪽 면이 노릇해지면 뒤집는다.",
+    "닭가슴살을 팬 한쪽으로 몰아 두고, 빈 쪽에 대파·양파·마늘을 넣어 볶는다.",
+    "채소가 어느 정도 볶이면 소스를 붓고 섞어 잠깐 졸인다.",
+    "양념이 닭가슴살에 배면 다지기로 고기를 잘게 부순다.",
+    "밥을 넣고 섞는다. 고정댓글대로라면 계란도 넣고, 영상처럼 재현하면 계란은 빼도 된다.",
+    "참깨와 소금·후추로 마무리하고 6통으로 나눈다."
+   ],
+   "macros": {
+    "per": "1인분(한 통)",
+    "kcal": 479,
+    "protein_g": 42,
+    "carb_g": 56,
+    "fat_g": 8.5,
+    "source": "영상 고정댓글",
+    "spoken_in_video": {
+     "protein_g": 42,
+     "kcal": null,
+     "note": "영상 훅은 단백질 42g만 말함. 479kcal·탄수·지방은 고정댓글"
+    },
+    "source_detail": "작성자 고정댓글의 1인분 매크로"
+   },
+   "tips": [
+    "다지기를 쓰면 고기가 결대로 찢기면서 소스가 배어, 밍밍한 닭가슴살도 먹기 쉬워진다고 설명한다.",
+    "댓글에서 꿀을 알룰로스로 바꾸면 맛은 덜해도 당을 줄일 수 있다는 의견이 있다. 영상/작성자가 제시한 공식 재료는 꿀 30g이다.",
+    "영상 촬영본은 계란을 빼서 만들었으니, 매크로(479kcal·단백질 42g)는 계란 6개 포함 레시피 기준일 수 있다."
+   ],
+   "equipment": [
+    "프라이팬",
+    "다지기",
+    "밀프렙 용기"
+   ],
+   "notes": "설명란은 비어 있고, 그램·매크로 전문은 작성자 고정댓글에 있다.",
+   "base_group": "밥·덮밥",
+   "meal_options": [
+    "점심",
+    "저녁"
+   ],
+   "goal_tags": [
+    "고단백",
+    "다이어트"
+   ],
+   "main_protein": "닭가슴살",
+   "flavor": "매콤달콤",
+   "flavors": [
+    "매콤달콤",
+    "간장"
+   ],
+   "pantry_keys": [
+    "chicken_breast",
+    "rice",
+    "egg",
+    "frozen_onion_veg",
+    "garlic",
+    "sriracha",
+    "honey",
+    "soy_sauce"
+   ],
+   "classification_thresholds": {
+    "high_protein_g": 30,
+    "diet_kcal_max": 500,
+    "diet_protein_min": 25,
+    "bulk_kcal_min": 600,
+    "note": "1인분 기준. 단백질 30g 이상이면 고단백. 500kcal 이하이면서 단백질 25g 이상이면 다이어트. 600kcal 이상이면 벌크업(고단백이어도 벌크업이 대표 목표). 어디에도 안 걸리면 유지."
+   }
+  },
+  {
+   "id": "chipotle-mix-burrito",
+   "name": "치폴레 믹스 부리또",
+   "source_url": "https://www.youtube.com/shorts/zpjTcr_B3hE",
+   "video_id": "zpjTcr_B3hE",
+   "channel": "요다맨 윤수민",
+   "channel_handle": "@요다맨윤수민",
+   "channel_url": "https://www.youtube.com/@요다맨윤수민",
+   "published": "2026-11-30",
+   "video_duration_s": 56,
+   "category": [
+    "부리또",
+    "밀프렙",
+    "원팬"
+   ],
+   "tags": [
+    "고단백",
+    "다이어트",
+    "닭가슴살",
+    "소고기",
+    "치폴레",
+    "멕시칸"
+   ],
+   "goal": "벌크업",
+   "meal": "점심",
+   "hook": "치폴레 부리또 사 먹지 말고, 고기로 꽉 채운 믹스 부리또를 한 번에 12개. 1개 666kcal · 단백질 48g",
+   "time": {
+    "minutes": null,
+    "source": "영상에 없음",
+    "estimate_minutes": 45,
+    "estimate_note": "닭가슴살 선행 조리+12개 말기·굽기 포함 추정. 영상 길이(0:56)가 아님"
+   },
+   "servings": 12,
+   "servings_source": "작성자 고정댓글",
+   "ingredients": [
+    {
+     "name": "다진 소고기",
+     "amount": 780,
+     "unit": "g",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "note": "조리 전",
+     "nutrition_key": "ground_beef_90"
+    },
+    {
+     "name": "닭가슴살",
+     "amount": 1000,
+     "unit": "g",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "note": "조리 전. 영상은 미리 구워 다지기로 찢어 둔 상태로 넣음",
+     "nutrition_key": "chicken_breast_raw"
+    },
+    {
+     "name": "또띠아",
+     "amount": 12,
+     "unit": "장",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "note": "30cm",
+     "nutrition_key": "flour_tortilla"
+    },
+    {
+     "name": "양파",
+     "amount": 360,
+     "unit": "g",
+     "group": "채소·콩",
+     "source": "작성자 고정댓글",
+     "note": "영상에서는 냉동 양파 사용",
+     "nutrition_key": "onion_raw"
+    },
+    {
+     "name": "노슈가 스위트콘",
+     "amount": 340,
+     "unit": "g",
+     "group": "채소·콩",
+     "source": "작성자 고정댓글",
+     "note": "영상은 '옥수수 캔'으로만 말함"
+    },
+    {
+     "name": "블랙빈",
+     "amount": 480,
+     "unit": "g",
+     "group": "채소·콩",
+     "source": "작성자 고정댓글",
+     "note": "통조림, 물기 뺀 것"
+    },
+    {
+     "name": "치폴레 소스",
+     "amount": 220,
+     "unit": "g",
+     "group": "양념",
+     "source": "작성자 고정댓글"
+    },
+    {
+     "name": "치폴레 시즈닝",
+     "amount": 30,
+     "unit": "g",
+     "group": "양념",
+     "source": "작성자 고정댓글"
+    },
+    {
+     "name": "슈레드 체다 치즈",
+     "amount": 120,
+     "unit": "g",
+     "group": "토핑",
+     "source": "작성자 고정댓글",
+     "note": "영상은 '슈레드 체다 치즈 절반'이라고만 함. 총량 120g은 고정댓글"
+    }
+   ],
+   "steps": [
+    "닭가슴살은 미리 구워 다지기로 찢어 둔다.",
+    "팬에 다진 소고기를 볶으며 치폴레 시즈닝을 듬뿍 뿌린다.",
+    "소고기가 어느 정도 익으면 양파(영상은 냉동)를 넣고 함께 볶는다.",
+    "찢어 둔 닭가슴살, 물기 뺀 블랙빈, 옥수수, 치폴레 소스를 넣는다.",
+    "다지기로 속재료를 섞고, 슈레드 체다 치즈를 넣어 섞는다.",
+    "또띠아에 속을 나눠 하나씩 만다.",
+    "팬에 접힌 면부터 올려 겉면을 굽는다."
+   ],
+   "macros": {
+    "per": "1인분(부리또 1개)",
+    "kcal": 666,
+    "protein_g": 48,
+    "carb_g": 74,
+    "fat_g": 19,
+    "source": "영상 고정댓글",
+    "spoken_in_video": {
+     "protein_g": null,
+     "kcal": null,
+     "note": "영상 훅에는 매크로 숫자를 말하지 않음"
+    },
+    "source_detail": "작성자 고정댓글의 1인분 매크로"
+   },
+   "tips": [
+    "작성자는 평소 콩밥을 싫어하지만 이 블랙빈은 맛있다고 한다. 물기를 빼고 쓴다.",
+    "부리또는 항상 접힌 면부터 굽는다.",
+    "1개 666kcal·탄수 74g이라 다이어트용으로는 든든한 한 끼이고, 양이 필요하면 목표에 맞게 조절하면 된다.",
+    "채널에서 추천하는 30cm 또띠아 제품 당류는 댓글에서 질문된 바 있다. 탄수 74g에 당류가 포함되는지는 제품 영양성분을 직접 보면 된다."
+   ],
+   "equipment": [
+    "프라이팬",
+    "다지기"
+   ],
+   "notes": "설명란은 비어 있음. 그램·12인분·매크로는 작성자 고정댓글.",
+   "base_group": "랩·부리또",
+   "meal_options": [
+    "점심",
+    "저녁"
+   ],
+   "goal_tags": [
+    "고단백",
+    "벌크업"
+   ],
+   "main_protein": "닭가슴살",
+   "flavor": "매운",
+   "flavors": [
+    "매운"
+   ],
+   "pantry_keys": [
+    "ground_beef",
+    "chicken_breast",
+    "tortilla",
+    "frozen_onion_veg"
+   ],
+   "classification_thresholds": {
+    "high_protein_g": 30,
+    "diet_kcal_max": 500,
+    "diet_protein_min": 25,
+    "bulk_kcal_min": 600,
+    "note": "1인분 기준. 단백질 30g 이상이면 고단백. 500kcal 이하이면서 단백질 25g 이상이면 다이어트. 600kcal 이상이면 벌크업(고단백이어도 벌크업이 대표 목표). 어디에도 안 걸리면 유지."
+   }
+  },
+  {
+   "id": "rose-chicken-breast-pasta",
+   "name": "로제 닭가슴살 파스타",
+   "source_url": "https://www.youtube.com/shorts/me2LvdZOYyo",
+   "video_id": "me2LvdZOYyo",
+   "channel": "요다맨 윤수민",
+   "channel_handle": "@요다맨윤수민",
+   "channel_url": "https://www.youtube.com/@요다맨윤수민",
+   "published": "2026-11-26",
+   "video_duration_s": 88,
+   "category": [
+    "파스타",
+    "밀프렙",
+    "원팬"
+   ],
+   "tags": [
+    "고단백",
+    "다이어트",
+    "닭가슴살",
+    "로제",
+    "그릭요거트",
+    "생크림없이"
+   ],
+   "goal": "고단백",
+   "meal": "점심",
+   "hook": "다이어트 중에 로제 파스타가 먹고 싶으면, 생크림 없이 한 통 530kcal · 단백질 46g",
+   "time": {
+    "minutes": null,
+    "source": "영상에 없음",
+    "estimate_minutes": 30,
+    "estimate_note": "면 삶기+소스 기준 추정. 영상 길이(1:28)가 아님"
+   },
+   "servings": 6,
+   "servings_source": "작성자 고정댓글",
+   "ingredients": [
+    {
+     "name": "닭가슴살",
+     "amount": 720,
+     "unit": "g",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "chicken_breast_raw"
+    },
+    {
+     "name": "통밀 펜네",
+     "amount": 420,
+     "unit": "g",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "note": "건면. 영상은 '미리 삶아둔 파스타'만 언급",
+     "nutrition_key": "whole_wheat_pasta_dry"
+    },
+    {
+     "name": "양파",
+     "amount": 240,
+     "unit": "g",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "onion_raw"
+    },
+    {
+     "name": "마늘",
+     "amount": 6,
+     "unit": "쪽",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "garlic_raw"
+    },
+    {
+     "name": "올리브유",
+     "amount": 15,
+     "unit": "ml",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "olive_oil"
+    },
+    {
+     "name": "소금",
+     "amount": null,
+     "unit": "약간",
+     "group": "메인",
+     "source": "작성자 고정댓글·영상",
+     "nutrition_key": "salt_pepper"
+    },
+    {
+     "name": "후추",
+     "amount": null,
+     "unit": "약간",
+     "group": "메인",
+     "source": "작성자 고정댓글·영상",
+     "nutrition_key": "salt_pepper"
+    },
+    {
+     "name": "토마토소스",
+     "amount": 360,
+     "unit": "g",
+     "group": "로제 소스",
+     "source": "작성자 고정댓글",
+     "note": "영상: 파스타 소스를 써도 되고 토마토 소스를 써도 된다",
+     "nutrition_key": "tomato_sauce"
+    },
+    {
+     "name": "저지방 우유",
+     "amount": 360,
+     "unit": "ml",
+     "group": "로제 소스",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "milk_lowfat_1"
+    },
+    {
+     "name": "무지방 그릭요거트",
+     "amount": 120,
+     "unit": "g",
+     "group": "로제 소스",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "greek_yogurt_nonfat"
+    },
+    {
+     "name": "파마산 치즈",
+     "amount": 50,
+     "unit": "g",
+     "group": "로제 소스",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "parmesan_grated"
+    },
+    {
+     "name": "고춧가루",
+     "amount": 3,
+     "unit": "g",
+     "group": "로제 소스",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "gochugaru"
+    },
+    {
+     "name": "파슬리",
+     "amount": 5,
+     "unit": "g",
+     "group": "토핑",
+     "source": "작성자 고정댓글"
+    }
+   ],
+   "steps": [
+    "통밀 펜네는 미리 삶아 둔다.",
+    "팬에 올리브유를 두르고 소금·후추한 닭가슴살을 구워, 다 익기 전에 잠깐 빼 둔다.",
+    "같은 팬에 양파와 마늘을 볶는다.",
+    "어느 정도 익으면 토마토소스(또는 파스타 소스)와 저지방 우유를 넣고 저은 뒤 고춧가루를 넣는다.",
+    "보글보글 끓기 시작하면 빼 둔 닭가슴살을 다시 넣고 끓인다.",
+    "익으면 다지기로 닭가슴살을 잘게 부순다.",
+    "불을 끄고 파마산 치즈와 무지방 그릭요거트를 넣어 섞는다. (팔팔 끓는 상태에서 넣으면 분리된다.)",
+    "삶아 둔 파스타를 넣고 섞은 뒤, 파슬리를 뿌려 6통으로 나눈다."
+   ],
+   "macros": {
+    "per": "1인분(한 통)",
+    "kcal": 530,
+    "protein_g": 46,
+    "carb_g": 64,
+    "fat_g": 10,
+    "source": "영상 고정댓글",
+    "spoken_in_video": {
+     "kcal": 530,
+     "protein_g": 46,
+     "note": "영상 훅에서 530칼로리·단백질 46g을 말함. 탄수 64g·지방 10g은 고정댓글"
+    },
+    "source_detail": "작성자 고정댓글의 1인분 매크로"
+   },
+   "tips": [
+    "파마산과 그릭요거트가 생크림 대신 꾸덕함을 만든다.",
+    "요거트·치즈는 반드시 불 끈 뒤에 넣는다. 끓는 소스에 넣으면 분리된다.",
+    "영상 후반 '멕시칸'으로 들린 자동자막은, 고정댓글의 제품명 '맥스컷' 홍보로 보는 것이 맞다. 레시피 재료가 아니다."
+   ],
+   "equipment": [
+    "프라이팬",
+    "다지기",
+    "면 삶는 냄비",
+    "밀프렙 용기"
+   ],
+   "notes": "설명란은 비어 있음. 그램은 작성자 고정댓글.",
+   "base_group": "파스타",
+   "meal_options": [
+    "점심",
+    "저녁"
+   ],
+   "goal_tags": [
+    "고단백"
+   ],
+   "main_protein": "닭가슴살",
+   "flavor": "크리미",
+   "flavors": [
+    "매운",
+    "크리미"
+   ],
+   "pantry_keys": [
+    "chicken_breast",
+    "pasta",
+    "frozen_onion_veg",
+    "garlic",
+    "olive_oil",
+    "tomato_sauce",
+    "milk",
+    "greek_yogurt",
+    "parmesan",
+    "gochugaru"
+   ],
+   "classification_thresholds": {
+    "high_protein_g": 30,
+    "diet_kcal_max": 500,
+    "diet_protein_min": 25,
+    "bulk_kcal_min": 600,
+    "note": "1인분 기준. 단백질 30g 이상이면 고단백. 500kcal 이하이면서 단백질 25g 이상이면 다이어트. 600kcal 이상이면 벌크업(고단백이어도 벌크업이 대표 목표). 어디에도 안 걸리면 유지."
+   }
+  },
+  {
+   "id": "truffle-mushroom-chicken-fried-rice",
+   "name": "트러플 머쉬룸 닭가슴살 볶음밥",
+   "source_url": "https://www.youtube.com/shorts/JZlvw8N7hrQ",
+   "video_id": "JZlvw8N7hrQ",
+   "channel": "요다맨 윤수민",
+   "channel_handle": "@요다맨윤수민",
+   "channel_url": "https://www.youtube.com/@요다맨윤수민",
+   "published": "2026-11-16",
+   "video_duration_s": 60,
+   "category": [
+    "볶음밥",
+    "밀프렙",
+    "원팬"
+   ],
+   "tags": [
+    "고단백",
+    "다이어트",
+    "닭가슴살",
+    "트러플",
+    "버섯",
+    "냉동채소"
+   ],
+   "goal": "다이어트",
+   "meal": "점심",
+   "hook": "다이어트 중에 느끼하고 꾸덕하고 살짝 고급스러운 맛이 당길 때, 한 통에 단백질 41g · 445kcal",
+   "time": {
+    "minutes": null,
+    "source": "영상에 없음",
+    "estimate_minutes": 20,
+    "estimate_note": "냉동 채소 사용 시 손질이 거의 없다고 설명. 추정. 영상 길이(1:00)가 아님"
+   },
+   "servings": 6,
+   "servings_source": "작성자 고정댓글",
+   "ingredients": [
+    {
+     "name": "닭가슴살",
+     "amount": 840,
+     "unit": "g",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "chicken_breast_raw"
+    },
+    {
+     "name": "흰쌀밥",
+     "amount": 900,
+     "unit": "g",
+     "group": "메인",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "cooked_white_rice"
+    },
+    {
+     "name": "양송이버섯",
+     "amount": 200,
+     "unit": "g",
+     "group": "채소",
+     "source": "작성자 고정댓글",
+     "note": "영상: 닭가슴살·마늘 제외하고는 전부 냉동 제품",
+     "nutrition_key": "mushroom_raw"
+    },
+    {
+     "name": "새송이버섯",
+     "amount": 200,
+     "unit": "g",
+     "group": "채소",
+     "source": "작성자 고정댓글",
+     "note": "냉동 사용 가능",
+     "nutrition_key": "mushroom_raw"
+    },
+    {
+     "name": "양파",
+     "amount": 240,
+     "unit": "g",
+     "group": "채소",
+     "source": "작성자 고정댓글",
+     "note": "냉동 사용 가능",
+     "nutrition_key": "onion_raw"
+    },
+    {
+     "name": "마늘",
+     "amount": 8,
+     "unit": "쪽",
+     "group": "채소",
+     "source": "작성자 고정댓글",
+     "note": "영상에서 생마늘을 쓰는 쪽으로 설명(냉동 제외)",
+     "nutrition_key": "garlic_raw"
+    },
+    {
+     "name": "트러플오일",
+     "amount": 15,
+     "unit": "ml",
+     "group": "마무리",
+     "source": "작성자 고정댓글"
+    },
+    {
+     "name": "파마산 치즈",
+     "amount": 30,
+     "unit": "g",
+     "group": "마무리",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "parmesan_grated"
+    },
+    {
+     "name": "파슬리",
+     "amount": 10,
+     "unit": "g",
+     "group": "마무리",
+     "source": "작성자 고정댓글"
+    },
+    {
+     "name": "소금",
+     "amount": null,
+     "unit": "약간",
+     "group": "마무리",
+     "source": "작성자 고정댓글·영상",
+     "nutrition_key": "salt_pepper"
+    },
+    {
+     "name": "후추",
+     "amount": null,
+     "unit": "약간",
+     "group": "마무리",
+     "source": "작성자 고정댓글·영상",
+     "nutrition_key": "salt_pepper"
+    }
+   ],
+   "steps": [
+    "팬에 닭가슴살을 먼저 굽는다.",
+    "어느 정도 익으면 양송이버섯·새송이버섯을 넣고, 이어서 마늘과 양파를 넣는다. (작성자는 닭가슴살과 마늘만 생것, 나머지는 냉동이라 손질이 거의 없다고 한다.)",
+    "소금·후추를 한 번 더 뿌리고 섞어, 노릇하게 구워 익힌다.",
+    "밥을 넣고 다지기로 골고루 섞는다.",
+    "파마산 치즈를 넣고 한 번 더 섞는다.",
+    "불을 끈 뒤 트러플 오일을 두르고, 파슬리를 뿌려 6통으로 나눈다."
+   ],
+   "macros": {
+    "per": "1인분(한 통)",
+    "kcal": 445,
+    "protein_g": 41,
+    "carb_g": 51,
+    "fat_g": 7.5,
+    "source": "영상 고정댓글",
+    "spoken_in_video": {
+     "protein_g": 41,
+     "kcal": null,
+     "note": "영상 훅은 단백질 41g만 말함. 445kcal·탄수·지방은 고정댓글"
+    },
+    "source_detail": "작성자 고정댓글의 1인분 매크로"
+   },
+   "tips": [
+    "트러플 오일은 불을 끈 뒤에 둘러 향을 살린다.",
+    "냉동 버섯·양파를 쓰면 손질 시간이 거의 없다.",
+    "밥과 재료를 섞을 때도 다지기를 사용한다."
+   ],
+   "equipment": [
+    "프라이팬",
+    "다지기",
+    "밀프렙 용기"
+   ],
+   "notes": "설명란은 비어 있음. 그램·매크로는 작성자 고정댓글.",
+   "base_group": "밥·덮밥",
+   "meal_options": [
+    "점심",
+    "저녁"
+   ],
+   "goal_tags": [
+    "고단백",
+    "다이어트"
+   ],
+   "main_protein": "닭가슴살",
+   "flavor": "크리미",
+   "flavors": [
+    "크리미"
+   ],
+   "pantry_keys": [
+    "chicken_breast",
+    "rice",
+    "frozen_onion_veg",
+    "garlic",
+    "parmesan"
+   ],
+   "classification_thresholds": {
+    "high_protein_g": 30,
+    "diet_kcal_max": 500,
+    "diet_protein_min": 25,
+    "bulk_kcal_min": 600,
+    "note": "1인분 기준. 단백질 30g 이상이면 고단백. 500kcal 이하이면서 단백질 25g 이상이면 다이어트. 600kcal 이상이면 벌크업(고단백이어도 벌크업이 대표 목표). 어디에도 안 걸리면 유지."
+   }
+  },
+  {
+   "id": "chicken-alfredo-mini-burrito",
+   "name": "다이어트 치킨 알프레도 미니 부리또",
+   "source_url": "https://www.youtube.com/shorts/uem9pVemoVM",
+   "video_id": "uem9pVemoVM",
+   "channel": "요다맨 윤수민",
+   "channel_handle": "@요다맨윤수민",
+   "channel_url": "https://www.youtube.com/@요다맨윤수민",
+   "published": "2026-10-21",
+   "video_duration_s": 31,
+   "category": [
+    "부리또",
+    "밀프렙"
+   ],
+   "tags": [
+    "고단백",
+    "다이어트",
+    "닭가슴살",
+    "알프레도",
+    "부리또",
+    "크리미"
+   ],
+   "goal": "다이어트",
+   "meal": "점심",
+   "hook": "근력 증가든 다이어트든, 미니 부리또 하나에 단백질 24g · 235kcal. 1인분(2개)은 470kcal · 단백질 49g",
+   "time": {
+    "minutes": null,
+    "source": "영상에 없음",
+    "estimate_minutes": 30,
+    "estimate_note": "닭 양념·익히기, 소스 믹서, 12개 말기 포함 추정. 영상 길이(0:31)가 아님"
+   },
+   "servings": 6,
+   "servings_source": "작성자 고정댓글",
+   "servings_note": "6인분, 미니 부리또 12개. 1인분=2개",
+   "ingredients": [
+    {
+     "name": "닭가슴살",
+     "amount": 900,
+     "unit": "g",
+     "group": "닭",
+     "source": "작성자 고정댓글",
+     "note": "조리 전. 영상 자동자막은 '1kg'라고 하지만 그램은 고정댓글 900g을 따른다. 영상은 깍둑썰기.",
+     "nutrition_key": "chicken_breast_raw"
+    },
+    {
+     "name": "올리브유",
+     "amount": 10,
+     "unit": "g",
+     "group": "닭",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "olive_oil"
+    },
+    {
+     "name": "소금",
+     "amount": 4,
+     "unit": "g",
+     "group": "닭",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "salt_pepper"
+    },
+    {
+     "name": "후추",
+     "amount": 1,
+     "unit": "g",
+     "group": "닭",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "salt_pepper"
+    },
+    {
+     "name": "마늘가루",
+     "amount": 3,
+     "unit": "g",
+     "group": "닭",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "garlic_powder"
+    },
+    {
+     "name": "파프리카 파우더",
+     "amount": 2,
+     "unit": "g",
+     "group": "닭",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "paprika_powder"
+    },
+    {
+     "name": "이탈리안 시즈닝",
+     "amount": 2,
+     "unit": "g",
+     "group": "닭",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "italian_seasoning"
+    },
+    {
+     "name": "코티지치즈",
+     "amount": 250,
+     "unit": "g",
+     "group": "알프레도 소스",
+     "source": "작성자 고정댓글",
+     "note": "지방 함량은 영상·고정댓글에 없음",
+     "nutrition_key": "cottage_cheese_lowfat_2"
+    },
+    {
+     "name": "무지방 우유",
+     "amount": 150,
+     "unit": "ml",
+     "group": "알프레도 소스",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "milk_skim"
+    },
+    {
+     "name": "파마산 치즈 가루",
+     "amount": 30,
+     "unit": "g",
+     "group": "알프레도 소스",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "parmesan_grated"
+    },
+    {
+     "name": "다진 마늘",
+     "amount": 15,
+     "unit": "g",
+     "group": "알프레도 소스",
+     "source": "작성자 고정댓글",
+     "nutrition_key": "garlic_raw"
+    },
+    {
+     "name": "통밀 또띠아",
+     "amount": 12,
+     "unit": "장",
+     "group": "랩",
+     "source": "작성자 고정댓글",
+     "note": "라카나스타 통밀 또띠아 20cm. 장당 중량은 댓글에 없음(장보기 환산만 시판 320g/8장=40g/장)",
+     "nutrition_key": "ww_tortilla_20cm"
+    }
+   ],
+   "steps": [
+    "닭가슴살을 깍둑썰기한다. (영상 자동자막)",
+    "올리브유·소금·후추·마늘가루·파프리카 파우더·이탈리안 시즈닝을 버무린다. (고정댓글 재료 구성. 영상은 양념만 언급)",
+    "양념한 닭가슴살을 익힌다. (쇼츠에 조리 장면이 있으나, 불 세기·시간은 영상에 수치로 나오지 않음)",
+    "코티지치즈, 무지방 우유, 파마산 치즈 가루, 다진 마늘을 믹서에 갈아 알프레도 소스를 만든다. (영상 + 고정댓글)",
+    "익힌 닭과 소스를 섞는다. (영상: '섞으면 이렇게')",
+    "통밀 또띠아 12장에 나눠 말아 미니 부리또 12개를 만든다. (영상 + 고정댓글)",
+    "1인분은 미니 부리또 2개다. (고정댓글)"
+   ],
+   "macros": {
+    "per": "1인분(미니 부리또 2개)",
+    "kcal": 470,
+    "protein_g": 49,
+    "carb_g": 37,
+    "fat_g": 14,
+    "source": "영상 고정댓글",
+    "spoken_in_video": {
+     "protein_g": 24,
+     "kcal": null,
+     "note": "영상 훅은 미니 부리또 1개 단백질 24g만 말함. 1개 235kcal와 1인분(2개) 470kcal·단백질 49g·탄수 37g·지방 14g는 고정댓글"
+    },
+    "source_detail": "작성자 고정댓글의 1인분(미니 부리또 2개) 매크로. 같은 댓글에 1개 235kcal · 단백질 24g도 적혀 있다.",
+    "piece": {
+     "per": "미니 부리또 1개",
+     "kcal": 235,
+     "protein_g": 24,
+     "source": "영상 고정댓글"
+    }
+   },
+   "tips": [
+    "자동자막은 닭가슴살을 1kg라고 하지만, 작성자 고정댓글은 900g이다. 그램은 고정댓글을 따른다.",
+    "알프레도 소스는 생크림 대신 코티지치즈·무지방 우유·파마산·다진 마늘을 믹서에 갈아 만든다(영상). 코티지치즈 지방 함량은 영상·댓글에 없다.",
+    "또띠아는 고정댓글 기준 라카나스타 통밀 또띠아 20cm 12장이다. 30cm 밀 또띠아와는 크기가 다르다.",
+    "설명란은 비어 있고, 그램·인분·매크로 전문은 작성자 고정댓글에 있다."
+   ],
+   "equipment": [
+    "프라이팬",
+    "믹서(블렌더)",
+    "밀프렙 용기"
+   ],
+   "notes": "설명란은 비어 있다. 메타데이터는 TubeAlfred·유튜브 공개 페이지, 대본은 TubeAlfred 한국어 자동자막, 재료·매크로는 유튜브 공개 작성자 고정댓글에서 확인했다. 게시 시각 2026-10-21 00:56:37-07:00 → 2026-10-21 16:56 Asia/Seoul.",
+   "base_group": "랩·부리또",
+   "meal_options": [
+    "점심",
+    "저녁"
+   ],
+   "goal_tags": [
+    "고단백",
+    "다이어트"
+   ],
+   "main_protein": "닭가슴살",
+   "flavor": "크리미",
+   "flavors": [
+    "크리미"
+   ],
+   "pantry_keys": [
+    "chicken_breast",
+    "olive_oil",
+    "garlic_powder",
+    "paprika_powder",
+    "italian_seasoning",
+    "cottage_cheese",
+    "milk",
+    "parmesan",
+    "garlic",
+    "tortilla"
+   ],
+   "classification_thresholds": {
+    "high_protein_g": 30,
+    "diet_kcal_max": 500,
+    "diet_protein_min": 25,
+    "bulk_kcal_min": 600,
+    "note": "1인분 기준. 단백질 30g 이상이면 고단백. 500kcal 이하이면서 단백질 25g 이상이면 다이어트. 600kcal 이상이면 벌크업(고단백이어도 벌크업이 대표 목표). 어디에도 안 걸리면 유지."
+   }
+  }
+ ],
+ "classification_thresholds": {
+  "high_protein_g": 30,
+  "diet_kcal_max": 500,
+  "diet_protein_min": 25,
+  "bulk_kcal_min": 600,
+  "note": "1인분 기준. 단백질 30g 이상이면 고단백. 500kcal 이하이면서 단백질 25g 이상이면 다이어트. 600kcal 이상이면 벌크업(고단백이어도 벌크업이 대표 목표). 어디에도 안 걸리면 유지."
+ },
+ "scope": "원본 쇼츠가 있는 레시피 5개만 앱에 넣음. 나머지 추정 레시피는 recipes_extra.json."
+}

@@ -1,0 +1,792 @@
+{
+ "checked_at": "2026-12-07 02:09 KST",
+ "recipes": [
+  {
+   "id": "sriracha-honey-chicken-fried-rice",
+   "total": 17192,
+   "per_serving": 2865,
+   "servings": 6,
+   "lines": [
+    {
+     "name": "닭가슴살",
+     "amount": 780,
+     "unit": "g",
+     "key": "chicken_breast",
+     "qty": 780,
+     "cost": 6162
+    },
+    {
+     "name": "흰쌀밥",
+     "amount": 900,
+     "unit": "g",
+     "key": "rice",
+     "qty": 900,
+     "cost": 3571
+    },
+    {
+     "name": "계란",
+     "amount": 6,
+     "unit": "개",
+     "key": "egg",
+     "qty": 6,
+     "cost": 2592
+    },
+    {
+     "name": "양파",
+     "amount": 240,
+     "unit": "g",
+     "key": "onion",
+     "qty": 240,
+     "cost": 792
+    },
+    {
+     "name": "대파",
+     "amount": 100,
+     "unit": "g",
+     "key": "scallion",
+     "qty": 100,
+     "cost": 1037
+    },
+    {
+     "name": "마늘",
+     "amount": 6,
+     "unit": "쪽",
+     "key": "garlic",
+     "qty": 30,
+     "cost": 525
+    },
+    {
+     "name": "스리라차",
+     "amount": 60,
+     "unit": "g",
+     "key": "sriracha",
+     "qty": 60,
+     "cost": 1103
+    },
+    {
+     "name": "꿀",
+     "amount": 30,
+     "unit": "g",
+     "key": "honey",
+     "qty": 30,
+     "cost": 839
+    },
+    {
+     "name": "저염간장",
+     "amount": 45,
+     "unit": "ml",
+     "key": "soy_sauce",
+     "qty": 45,
+     "cost": 440
+    },
+    {
+     "name": "참깨",
+     "amount": 2,
+     "unit": "작은술",
+     "key": "sesame",
+     "qty": 6,
+     "cost": 131
+    }
+   ],
+   "unpriced": []
+  },
+  {
+   "id": "chipotle-mix-burrito",
+   "total": 55778,
+   "per_serving": 4648,
+   "servings": 12,
+   "lines": [
+    {
+     "name": "다진 소고기",
+     "amount": 780,
+     "unit": "g",
+     "key": "ground_beef",
+     "qty": 780,
+     "cost": 13182
+    },
+    {
+     "name": "닭가슴살",
+     "amount": 1000,
+     "unit": "g",
+     "key": "chicken_breast",
+     "qty": 1000,
+     "cost": 7900
+    },
+    {
+     "name": "또띠아",
+     "amount": 12,
+     "unit": "장",
+     "key": "tortilla",
+     "qty": 720,
+     "cost": 5550
+    },
+    {
+     "name": "양파",
+     "amount": 360,
+     "unit": "g",
+     "key": "onion",
+     "qty": 360,
+     "cost": 1188
+    },
+    {
+     "name": "노슈가 스위트콘",
+     "amount": 340,
+     "unit": "g",
+     "key": "corn",
+     "qty": 340,
+     "cost": 4400
+    },
+    {
+     "name": "블랙빈",
+     "amount": 480,
+     "unit": "g",
+     "key": "black_bean",
+     "qty": 480,
+     "cost": 4284
+    },
+    {
+     "name": "치폴레 소스",
+     "amount": 220,
+     "unit": "g",
+     "key": "chipotle_sauce",
+     "qty": 220,
+     "cost": 5313
+    },
+    {
+     "name": "치폴레 시즈닝",
+     "amount": 30,
+     "unit": "g",
+     "key": "chipotle_seasoning",
+     "qty": 30,
+     "cost": 12486
+    },
+    {
+     "name": "슈레드 체다 치즈",
+     "amount": 120,
+     "unit": "g",
+     "key": "cheddar",
+     "qty": 120,
+     "cost": 1476
+    }
+   ],
+   "unpriced": []
+  },
+  {
+   "id": "rose-chicken-breast-pasta",
+   "total": 26590,
+   "per_serving": 4432,
+   "servings": 6,
+   "lines": [
+    {
+     "name": "닭가슴살",
+     "amount": 720,
+     "unit": "g",
+     "key": "chicken_breast",
+     "qty": 720,
+     "cost": 5688
+    },
+    {
+     "name": "통밀 펜네",
+     "amount": 420,
+     "unit": "g",
+     "key": "pasta",
+     "qty": 420,
+     "cost": 8020
+    },
+    {
+     "name": "양파",
+     "amount": 240,
+     "unit": "g",
+     "key": "onion",
+     "qty": 240,
+     "cost": 792
+    },
+    {
+     "name": "마늘",
+     "amount": 6,
+     "unit": "쪽",
+     "key": "garlic",
+     "qty": 30,
+     "cost": 525
+    },
+    {
+     "name": "올리브유",
+     "amount": 15,
+     "unit": "ml",
+     "key": "olive_oil",
+     "qty": 15,
+     "cost": 440
+    },
+    {
+     "name": "토마토소스",
+     "amount": 360,
+     "unit": "g",
+     "key": "tomato_sauce",
+     "qty": 360,
+     "cost": 1682
+    },
+    {
+     "name": "저지방 우유",
+     "amount": 360,
+     "unit": "ml",
+     "key": "milk",
+     "qty": 360,
+     "cost": 1005
+    },
+    {
+     "name": "무지방 그릭요거트",
+     "amount": 120,
+     "unit": "g",
+     "key": "greek_yogurt",
+     "qty": 120,
+     "cost": 2678
+    },
+    {
+     "name": "파마산 치즈",
+     "amount": 50,
+     "unit": "g",
+     "key": "parmesan",
+     "qty": 50,
+     "cost": 5171
+    },
+    {
+     "name": "고춧가루",
+     "amount": 3,
+     "unit": "g",
+     "key": "gochugaru",
+     "qty": 3,
+     "cost": 90
+    },
+    {
+     "name": "파슬리",
+     "amount": 5,
+     "unit": "g",
+     "key": "parsley",
+     "qty": 5,
+     "cost": 498
+    }
+   ],
+   "unpriced": []
+  },
+  {
+   "id": "truffle-mushroom-chicken-fried-rice",
+   "total": 20753,
+   "per_serving": 3459,
+   "servings": 6,
+   "lines": [
+    {
+     "name": "닭가슴살",
+     "amount": 840,
+     "unit": "g",
+     "key": "chicken_breast",
+     "qty": 840,
+     "cost": 6636
+    },
+    {
+     "name": "흰쌀밥",
+     "amount": 900,
+     "unit": "g",
+     "key": "rice",
+     "qty": 900,
+     "cost": 3571
+    },
+    {
+     "name": "양송이버섯",
+     "amount": 200,
+     "unit": "g",
+     "key": "button_mushroom",
+     "qty": 200,
+     "cost": 1730
+    },
+    {
+     "name": "새송이버섯",
+     "amount": 200,
+     "unit": "g",
+     "key": "king_oyster",
+     "qty": 200,
+     "cost": 1454
+    },
+    {
+     "name": "양파",
+     "amount": 240,
+     "unit": "g",
+     "key": "onion",
+     "qty": 240,
+     "cost": 792
+    },
+    {
+     "name": "마늘",
+     "amount": 8,
+     "unit": "쪽",
+     "key": "garlic",
+     "qty": 40,
+     "cost": 700
+    },
+    {
+     "name": "트러플오일",
+     "amount": 15,
+     "unit": "ml",
+     "key": "truffle_oil",
+     "qty": 15,
+     "cost": 1770
+    },
+    {
+     "name": "파마산 치즈",
+     "amount": 30,
+     "unit": "g",
+     "key": "parmesan",
+     "qty": 30,
+     "cost": 3102
+    },
+    {
+     "name": "파슬리",
+     "amount": 10,
+     "unit": "g",
+     "key": "parsley",
+     "qty": 10,
+     "cost": 997
+    }
+   ],
+   "unpriced": []
+  },
+  {
+   "id": "chicken-alfredo-mini-burrito",
+   "total": 26049,
+   "per_serving": 4342,
+   "servings": 6,
+   "lines": [
+    {
+     "name": "닭가슴살",
+     "amount": 900,
+     "unit": "g",
+     "key": "chicken_breast",
+     "qty": 900,
+     "cost": 7110
+    },
+    {
+     "name": "올리브유",
+     "amount": 10,
+     "unit": "g",
+     "key": "olive_oil",
+     "qty": 11.1,
+     "cost": 326
+    },
+    {
+     "name": "마늘가루",
+     "amount": 3,
+     "unit": "g",
+     "key": "garlic_powder",
+     "qty": 3,
+     "cost": 810
+    },
+    {
+     "name": "파프리카 파우더",
+     "amount": 2,
+     "unit": "g",
+     "key": "paprika",
+     "qty": 2,
+     "cost": 205
+    },
+    {
+     "name": "이탈리안 시즈닝",
+     "amount": 2,
+     "unit": "g",
+     "key": "italian_seasoning",
+     "qty": 2,
+     "cost": 220
+    },
+    {
+     "name": "코티지치즈",
+     "amount": 250,
+     "unit": "g",
+     "key": "cottage_cheese",
+     "qty": 250,
+     "cost": 6875
+    },
+    {
+     "name": "무지방 우유",
+     "amount": 150,
+     "unit": "ml",
+     "key": "milk",
+     "qty": 150,
+     "cost": 419
+    },
+    {
+     "name": "파마산 치즈 가루",
+     "amount": 30,
+     "unit": "g",
+     "key": "parmesan",
+     "qty": 30,
+     "cost": 3102
+    },
+    {
+     "name": "다진 마늘",
+     "amount": 15,
+     "unit": "g",
+     "key": "garlic",
+     "qty": 15,
+     "cost": 262
+    },
+    {
+     "name": "통밀 또띠아",
+     "amount": 12,
+     "unit": "장",
+     "key": "ww_tortilla",
+     "qty": 480,
+     "cost": 6720
+    }
+   ],
+   "unpriced": []
+  }
+ ],
+ "used_keys": [
+  "black_bean",
+  "button_mushroom",
+  "cheddar",
+  "chicken_breast",
+  "chipotle_sauce",
+  "chipotle_seasoning",
+  "corn",
+  "cottage_cheese",
+  "egg",
+  "garlic",
+  "garlic_powder",
+  "gochugaru",
+  "greek_yogurt",
+  "ground_beef",
+  "honey",
+  "italian_seasoning",
+  "king_oyster",
+  "milk",
+  "olive_oil",
+  "onion",
+  "paprika",
+  "parmesan",
+  "parsley",
+  "pasta",
+  "rice",
+  "scallion",
+  "sesame",
+  "soy_sauce",
+  "sriracha",
+  "tomato_sauce",
+  "tortilla",
+  "truffle_oil",
+  "ww_tortilla"
+ ],
+ "plan": {
+  "title": "2주 샘플 밀프렙 (아침·점심·저녁 + 간식)",
+  "rows": [],
+  "grand_total": 0,
+  "used_value": 0,
+  "meals": 0,
+  "per_meal_purchase": 0,
+  "per_meal_used": 0
+ },
+ "all_once": {
+  "rows": [
+   {
+    "key": "chicken_breast",
+    "need": 4240.0,
+    "unit": "g",
+    "packages": 3,
+    "package_price": 15800,
+    "line_total": 47400,
+    "used_value": 33496
+   },
+   {
+    "key": "ground_beef",
+    "need": 780.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 16900,
+    "line_total": 16900,
+    "used_value": 13182
+   },
+   {
+    "key": "chipotle_seasoning",
+    "need": 30.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 31630,
+    "line_total": 31630,
+    "used_value": 12486
+   },
+   {
+    "key": "parmesan",
+    "need": 110.0,
+    "unit": "g",
+    "packages": 2,
+    "package_price": 8790,
+    "line_total": 17580,
+    "used_value": 11375
+   },
+   {
+    "key": "pasta",
+    "need": 420.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 9548,
+    "line_total": 9548,
+    "used_value": 8020
+   },
+   {
+    "key": "rice",
+    "need": 1800.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 20000,
+    "line_total": 20000,
+    "used_value": 7143
+   },
+   {
+    "key": "cottage_cheese",
+    "need": 250.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 11000,
+    "line_total": 11000,
+    "used_value": 6875
+   },
+   {
+    "key": "ww_tortilla",
+    "need": 480.0,
+    "unit": "g",
+    "packages": 2,
+    "package_price": 4480,
+    "line_total": 8960,
+    "used_value": 6720
+   },
+   {
+    "key": "tortilla",
+    "need": 720.0,
+    "unit": "g",
+    "packages": 2,
+    "package_price": 4440,
+    "line_total": 8880,
+    "used_value": 5550
+   },
+   {
+    "key": "chipotle_sauce",
+    "need": 220.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 22700,
+    "line_total": 22700,
+    "used_value": 5313
+   },
+   {
+    "key": "corn",
+    "need": 340.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 5500,
+    "line_total": 5500,
+    "used_value": 4400
+   },
+   {
+    "key": "black_bean",
+    "need": 480.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 7140,
+    "line_total": 7140,
+    "used_value": 4284
+   },
+   {
+    "key": "onion",
+    "need": 1080.0,
+    "unit": "g",
+    "packages": 2,
+    "package_price": 3300,
+    "line_total": 6600,
+    "used_value": 3564
+   },
+   {
+    "key": "greek_yogurt",
+    "need": 120.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 22320,
+    "line_total": 22320,
+    "used_value": 2678
+   },
+   {
+    "key": "egg",
+    "need": 6.0,
+    "unit": "개",
+    "packages": 1,
+    "package_price": 12960,
+    "line_total": 12960,
+    "used_value": 2592
+   },
+   {
+    "key": "garlic",
+    "need": 115.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 17500,
+    "line_total": 17500,
+    "used_value": 2012
+   },
+   {
+    "key": "truffle_oil",
+    "need": 15.0,
+    "unit": "ml",
+    "packages": 1,
+    "package_price": 29500,
+    "line_total": 29500,
+    "used_value": 1770
+   },
+   {
+    "key": "button_mushroom",
+    "need": 200.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 8650,
+    "line_total": 8650,
+    "used_value": 1730
+   },
+   {
+    "key": "tomato_sauce",
+    "need": 360.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 14020,
+    "line_total": 14020,
+    "used_value": 1682
+   },
+   {
+    "key": "parsley",
+    "need": 15.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 2990,
+    "line_total": 2990,
+    "used_value": 1495
+   },
+   {
+    "key": "cheddar",
+    "need": 120.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 12300,
+    "line_total": 12300,
+    "used_value": 1476
+   },
+   {
+    "key": "king_oyster",
+    "need": 200.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 13090,
+    "line_total": 13090,
+    "used_value": 1454
+   },
+   {
+    "key": "milk",
+    "need": 510.0,
+    "unit": "ml",
+    "packages": 1,
+    "package_price": 20100,
+    "line_total": 20100,
+    "used_value": 1424
+   },
+   {
+    "key": "sriracha",
+    "need": 60.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 8860,
+    "line_total": 8860,
+    "used_value": 1103
+   },
+   {
+    "key": "scallion",
+    "need": 100.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 6220,
+    "line_total": 6220,
+    "used_value": 1037
+   },
+   {
+    "key": "honey",
+    "need": 30.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 25170,
+    "line_total": 25170,
+    "used_value": 839
+   },
+   {
+    "key": "garlic_powder",
+    "need": 3.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 17230,
+    "line_total": 17230,
+    "used_value": 810
+   },
+   {
+    "key": "olive_oil",
+    "need": 26.1,
+    "unit": "ml",
+    "packages": 1,
+    "package_price": 26380,
+    "line_total": 26380,
+    "used_value": 765
+   },
+   {
+    "key": "soy_sauce",
+    "need": 45.0,
+    "unit": "ml",
+    "packages": 1,
+    "package_price": 17600,
+    "line_total": 17600,
+    "used_value": 440
+   },
+   {
+    "key": "italian_seasoning",
+    "need": 2.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 9900,
+    "line_total": 9900,
+    "used_value": 220
+   },
+   {
+    "key": "paprika",
+    "need": 2.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 5630,
+    "line_total": 5630,
+    "used_value": 205
+   },
+   {
+    "key": "sesame",
+    "need": 6.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 19710,
+    "line_total": 19710,
+    "used_value": 131
+   },
+   {
+    "key": "gochugaru",
+    "need": 3.0,
+    "unit": "g",
+    "packages": 1,
+    "package_price": 15000,
+    "line_total": 15000,
+    "used_value": 90
+   }
+  ],
+  "grand_total": 518968,
+  "used_value": 146363,
+  "meals": 36,
+  "per_meal_purchase": 14416,
+  "per_meal_used": 4066
+ }
+}
