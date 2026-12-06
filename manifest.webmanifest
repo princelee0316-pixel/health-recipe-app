@@ -1,0 +1,40 @@
+{
+  "id": "/health-recipe-app/",
+  "name": "헬스 레시피",
+  "short_name": "헬스 레시피",
+  "description": "요다맨 윤수민 쇼츠 고단백 밀프렙 레시피 5가지",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "/health-recipe-app/",
+  "scope": "/health-recipe-app/",
+  "display": "standalone",
+  "background_color": "#f3efe4",
+  "theme_color": "#145c3a",
+  "categories": ["food", "health"],
+  "icons": [
+    {
+      "src": "/health-recipe-app/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/health-recipe-app/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/health-recipe-app/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/health-recipe-app/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
